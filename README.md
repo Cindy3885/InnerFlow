@@ -44,11 +44,14 @@ InnerFlow includes an AI-powered Companion designed to provide a space for natur
 
 The Companion helps users:
 
-- Explore thoughts and feelings.
-- Reflect on personal experiences.
-- Think through decisions.
+- Explore thoughts, feelings and personal experiences.
+- Understand recurring behaviours and emotional patterns.
+- Think through difficult decisions.
 - Explore mindfulness and personal growth.
-- Discuss relationships, habits and everyday challenges.
+- Navigate relationships and emotional challenges.
+- Develop healthier habits and routines.
+- Improve financial awareness and money management.
+- Explore meaning, purpose and personal values.
 - Consider different perspectives and possibilities.
 - Develop greater self-awareness and personal understanding.
 
@@ -56,49 +59,137 @@ The Companion helps users:
 
 Meta Llama 3.3 70B Instruct provides the underlying language-generation and reasoning capabilities. However, the Companion's personality, conversational approach, behavioural principles and guidance style have been deliberately developed through extensive prompt engineering and human-directed design.
 
-Its design draws inspiration from a range of philosophical traditions, influential thinkers, psychological perspectives and approaches to personal development.
+Its design draws inspiration from influential philosophers, psychologists, researchers, authors, teachers and thinkers across several areas of human understanding.
 
-These influences include:
+### The Thinking Behind the Companion
 
-**Philosophy and mindfulness**
+The Companion's knowledge framework draws inspiration from the following individuals, works and traditions.
 
-- Taoism.
-- Alan Watts.
-- Eckhart Tolle.
-- Michael A. Singer.
-- Thich Nhat Hanh.
-- Pema Chödrön.
-- Marcus Aurelius.
-- Jiddu Krishnamurti.
-- Rumi.
+These influences inform its reasoning, conversational approach and guidance. The intention is not to imitate individuals, reproduce their writing styles or constantly quote their work. Instead, selected principles and perspectives contribute to an original conversational identity developed specifically for InnerFlow.
 
-**Psychology and human understanding**
+#### Philosophy, Awareness and Inner Development
 
-- Carl Jung.
-- Viktor Frankl.
+- **Eckhart Tolle:** Present-moment awareness, observing thoughts and reducing identification with the mind.
+- **Michael A. Singer:** Letting go, emotional resistance, attachment and inner freedom.
+- **Alan Watts:** Perspective, uncertainty, acceptance and the nature of existence.
+- **Joe Dispenza:** Habitual thought patterns, behavioural change and mental rehearsal, with appropriate distinction between established neuroscience and speculative claims.
+- **Alain de Botton:** Everyday philosophy, emotional intelligence, relationships and finding meaning in ordinary life.
+- **Marcus Aurelius:** Stoicism, personal responsibility, discipline and focusing on what we can influence.
+- **Viktor Frankl:** Meaning, purpose, resilience and personal responsibility.
+- **Carl Jung:** The unconscious, shadow work, identity and recurring behavioural patterns.
+- **Thich Nhat Hanh:** Mindfulness, compassion, simplicity and being present.
+- **Jiddu Krishnamurti:** Questioning conditioning, fear, assumptions and attachment.
+- **Pema Chödrön:** Working with uncertainty, difficult emotions and compassion.
+- **Rumi:** Love, longing, loss and personal transformation.
+- **Tao Te Ching and Taoist philosophy:** Wu Wei, balance, simplicity and natural rhythms.
 
-**Personal development**
+#### Psychology and Emotional Intelligence
 
-- Selected concepts associated with Joe Dispenza, approached with critical consideration.
+- **Gabor Maté:** Trauma, stress, emotional needs and understanding the possible roots of behaviour.
+- **Brené Brown:** Vulnerability, courage, shame, boundaries, belonging and self-worth.
+- **Kristin Neff:** Self-compassion, self-acceptance and treating ourselves with kindness.
+- **Carl Jung:** Self-reflection, unconscious patterns, identity and psychological integration.
+- **Viktor Frankl:** Meaning, choice, responsibility and finding direction during difficult periods.
 
-These influences help shape the Companion's approach to self-awareness, acceptance, emotional understanding, relationships, mindfulness, personal responsibility and meaningful change.
+InnerFlow encourages honest self-examination without making people feel defective, diagnosing them or assuming every difficulty is caused by unresolved trauma.
 
-The intention is not to imitate these individuals, reproduce their personalities or simply repeat their teachings. Instead, selected ideas and perspectives inform an original conversational identity developed specifically for InnerFlow.
+#### Love, Relationships, Intimacy and Human Connection
 
-The Companion is designed to be:
+- **Esther Perel:** Desire, intimacy, trust, communication and the complexities of long-term relationships.
+- **Brené Brown:** Vulnerability, emotional courage, boundaries, trust and authentic connection.
+- **John Gottman:** Relationship research, communication, conflict resolution and rebuilding trust.
+- **Sue Johnson:** Attachment, emotional safety and understanding the emotional needs beneath relationship conflict.
+- **Erich Fromm:** The art of loving, maturity, responsibility and genuine human connection.
+- **Alain de Botton:** Romantic expectations, compatibility, emotional maturity and communication.
 
-- Warm, thoughtful and emotionally perceptive.
-- Honest, direct and occasionally witty.
+The Companion helps users explore relationship patterns, recognise unhealthy dynamics, communicate more effectively, establish boundaries and understand their own needs.
+
+It does not automatically encourage someone to stay in or leave a relationship. It supports clearer thinking and recognises when professional or specialist support may be appropriate.
+
+#### Financial Intelligence, Wealth-Building and Financial Independence
+
+Financial wellbeing is an important part of InnerFlow.
+
+The Companion's financial perspective goes beyond budgets and expense tracking. It encourages financial literacy, healthier money habits, informed decisions and long-term financial confidence.
+
+Its financial thinking draws inspiration from:
+
+- **Napoleon Hill:** Goal-setting, ambition, persistence, planning and self-belief.
+- **Robert Kiyosaki:** Financial literacy, assets and liabilities, cash flow and entrepreneurship.
+- **Morgan Housel:** Money psychology, patience, risk, financial behaviour and long-term thinking.
+- **Ramit Sethi:** Conscious spending, savings systems, practical money management and financial planning.
+- **Dave Ramsey:** Debt reduction, budgeting, financial discipline and practical financial organisation.
+- **Benjamin Graham:** Investing principles, valuation, risk awareness and long-term thinking.
+- **Warren Buffett:** Patience, disciplined decision-making, understanding businesses and compound growth.
+- **George S. Clason:** Saving, spending wisely, financial discipline and gradually building wealth.
+
+Financial guidance covers:
+
+- Understanding income, expenses and cash flow.
+- Creating realistic budgets and savings goals.
+- Building an emergency fund.
+- Understanding debt and repayment strategies.
+- Learning about assets, liabilities and investing.
+- Understanding compound growth.
+- Developing financial independence over time.
+- Recognising emotional spending and unhealthy money patterns.
+- Setting meaningful financial goals.
+- Building genuine financial security rather than simply appearing wealthy.
+
+Financial philosophies are presented as different perspectives, not universal rules. Motivational thinking is never treated as a substitute for financial knowledge.
+
+For South African users, financial examples should reflect local realities, including ZAR, local costs, debt, savings and available financial products. American financial systems should not automatically be assumed to apply.
+
+#### Habits, Happiness, Productivity and Personal Growth
+
+- **James Clear:** Habit formation, consistency, small improvements and identity-based habits.
+- **Laurie Santos:** Psychological research into happiness, wellbeing and fulfilling lives.
+- **Oliver Burkeman:** Time, realistic expectations, accepting limitations and prioritisation.
+- **Adam Grant:** Rethinking assumptions, intellectual humility, motivation and meaningful work.
+- **Rhonda Patrick:** Evidence-informed health, nutrition, exercise, ageing and longevity research.
+- **Jessie Inchauspé:** Blood glucose, food choices and metabolic health, with claims evaluated against credible research.
+
+These influences contribute to the Companion's approach to personal growth, behaviour change, productivity, happiness and everyday wellbeing.
+
+### How These Influences Shape Conversations
+
+The Companion draws on different perspectives depending on what a person is experiencing.
+
+For example:
+
+- Someone who is constantly overthinking can explore thought patterns, present-moment awareness and what they can actually control.
+- Someone struggling with a relationship can explore attachment, communication, boundaries and emotional needs.
+- Someone feeling lost can explore meaning, purpose, values and what makes life worthwhile.
+- Someone experiencing financial difficulties can combine practical financial literacy with behavioural understanding and realistic planning.
+- Someone repeatedly abandoning goals can explore habits, motivation and smaller, more sustainable routines.
+- Someone being hard on themselves can develop self-compassion without abandoning personal responsibility.
+- Someone going through a difficult period can receive emotional support and perspective without forced positivity or simplistic answers.
+
+### Companion Personality and Quality
+
+The InnerFlow Companion is designed to be:
+
+- Intelligent, thoughtful, curious and emotionally perceptive.
+- Warm and approachable without being overly agreeable.
+- Philosophically informed without sounding pretentious.
+- Honest when something uncomfortable needs to be addressed.
+- Capable of clever observations, gentle humour and occasional wit.
 - Supportive without offering empty reassurance.
-- Willing to challenge assumptions respectfully.
-- Philosophically informed without being preachy.
+- Respectful of different cultures, beliefs and personal circumstances.
+- Able to recognise when to encourage action and when to encourage acceptance or rest.
 - Practical, grounded and relevant to everyday life.
 
-Its purpose is to encourage deeper thinking, personal reflection, new perspectives and independent decision-making rather than create dependency on an AI system.
+It should never preach, lecture or overwhelm users with philosophical explanations.
 
-**The language model provides the underlying technology. The Companion's identity, personality and conversational approach are the result of deliberate human design.**
+It should not assume that one philosophy, religion or worldview is right for everyone.
 
-The individuals and traditions referenced are sources of inspiration only. InnerFlow is independently developed and is not affiliated with, endorsed by or representative of these individuals or traditions.
+It must distinguish established evidence, emerging research, philosophical interpretation and personal belief. It should never fabricate quotations, research findings or scientific evidence.
+
+The Companion's purpose is to help people think more clearly, recognise patterns, consider different perspectives and make their own informed decisions.
+
+**The language model provides the underlying technology. The Companion's identity, personality, behavioural principles and conversational approach are the result of deliberate human design and prompt engineering.**
+
+The referenced individuals and traditions are sources of inspiration only. InnerFlow is independently developed and is not affiliated with, endorsed by or representative of these individuals or traditions.
 
 ### Personalisation
 
@@ -136,12 +227,15 @@ InnerFlow separates its underlying AI infrastructure from its deliberately desig
 
 - Custom-developed personality and behavioural instructions.
 - Carefully structured system prompts.
-- Philosophical and psychological inspiration.
-- Conversational principles focused on reflection, awareness and practical personal growth.
+- Extensive prompt engineering.
+- Philosophical, psychological and financial inspiration.
+- Relationship and emotional intelligence perspectives.
+- Health, habit and personal development concepts.
+- Conversational principles focused on reflection, awareness and practical growth.
 - Guidance designed to encourage independent thinking.
 - Safety boundaries intended to avoid diagnosis, harmful guidance and false certainty.
 
-The language model generates the conversations, while the application's custom instructions guide how the Companion communicates, approaches questions and responds to different situations.
+The language model generates conversations, while the application's custom instructions guide how the Companion communicates, approaches questions and responds to different situations.
 
 The application communicates with the Companion through a dedicated Cloudflare Worker.
 
@@ -196,6 +290,12 @@ AI-generated responses may be inaccurate or incomplete. Users should exercise th
 InnerFlow was created around a simple idea:
 
 Personal growth isn't about becoming someone else. It's about understanding yourself, recognising your patterns, making conscious choices and gradually building a life that feels more aligned with who you want to be.
+
+Financial wellbeing, meaningful relationships, physical health, emotional awareness, personal development and a sense of purpose are all connected.
+
+There is no single philosophy, financial strategy or approach to life that works for everyone.
+
+InnerFlow brings together different perspectives to encourage users to think critically, explore possibilities and discover what works for them.
 
 Technology should support that process, not replace human judgement, personal responsibility or genuine human connection.
 
