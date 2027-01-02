@@ -385,10 +385,9 @@ InnerFlow aims to bring practical tools, thoughtful guidance and personal develo
 
 ---
 
-## 👩‍💻 Developer
 
 **Independently developed by Cindy Swigelaar.**
 
 InnerFlow represents an independent software development project combining application engineering, AI integration, prompt engineering, conversational design and personal development concepts.
 
-Copyright © Cindy Swigelaar.
+Copyright © Cindy Swigelaar
