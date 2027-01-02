@@ -63,7 +63,7 @@ Its design draws inspiration from influential philosophers, psychologists, resea
 
 ### The Thinking Behind the Companion
 
-The Companion's knowledge framework draws inspiration from the following individuals, works and traditions.
+The Companion's knowledge framework draws inspiration from the following individuals, works and traditions (from whom I personally draw inspiration from).
 
 These influences inform its reasoning, conversational approach and guidance. The intention is not to imitate individuals, reproduce their writing styles or constantly quote their work. Instead, selected principles and perspectives contribute to an original conversational identity developed specifically for InnerFlow.
 
@@ -82,6 +82,7 @@ These influences inform its reasoning, conversational approach and guidance. The
 - **Pema Chödrön:** Working with uncertainty, difficult emotions and compassion.
 - **Rumi:** Love, longing, loss and personal transformation.
 - **Tao Te Ching and Taoist philosophy:** Wu Wei, balance, simplicity and natural rhythms.
+- **Dr. Tina Seelig:** Opportunity creation, possibility thinking, calculated risks, relationships, creativity, and developing the habits that make us more fortunate (consistency, follow-through, reimagining the frame etc).
 
 #### Psychology and Emotional Intelligence
 
